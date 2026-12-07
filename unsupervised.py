@@ -287,7 +287,7 @@ class KMeans(ClusterMixin, TransformerMixin, BaseEstimator):
         Returns:
             self, fitted.
         """
-        X = self._check_input(X)
+        
 
         X = self._check_input (X)
         rng = np.random.default_rng (self.random_state)
