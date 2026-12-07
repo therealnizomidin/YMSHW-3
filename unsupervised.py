@@ -570,7 +570,7 @@ class PCA(TransformerMixin, BaseEstimator):
             np.ndarray of shape (m, k): (X - mean_) @ components_.T.
         """
         X = self._check_fitted_input(X, self.mean_.shape[0])
-        X = self._check_fitted_input (X, self.mean_.shape[0])
+        
 
         return (X - self.mean_) @ self.components_.T
 
@@ -586,8 +586,6 @@ class PCA(TransformerMixin, BaseEstimator):
             plane through mean_ spanned by the components.
         """
         Z = self._check_fitted_input(Z, self.n_components_)
-        Z = self._check_fitted_input (Z, self.n_components_)
-
         return Z @ self.components_ + self.mean_
 
     def _check_fitted_input(self, X, n_columns):
